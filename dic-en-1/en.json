@@ -1,0 +1,17 @@
+{
+  "bytes": 17731584,
+  "cambios": "Recortado por Genette: hasta 2 acepciones de 160 letras por entrada.",
+  "entradas": 135965,
+  "esquema": 1,
+  "fecha": "2026-12-11",
+  "formas": 4450,
+  "fuente": "Open English WordNet; Princeton WordNet",
+  "gz_bytes": 6966299,
+  "gz_sha256": "0ec6fbbc8b566d3d82660050ef2fb2a994e5636652bf5e29098e76efcc4fa8d1",
+  "idioma": "en",
+  "lemas": 128063,
+  "licencia": "CC BY 4.0",
+  "origen_sha256": "4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c",
+  "pagina": "https://en-word.net/lemma/",
+  "sha256": "6e8a654b45734965ac6ce649d81b3869c1dc494ddf78219cf50aaead6bce471d"
+}
