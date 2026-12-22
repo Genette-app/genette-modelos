@@ -1,0 +1,17 @@
+{
+  "bytes": 15290368,
+  "cambios": "Recortado por Genette: hasta 2 acepciones de 160 letras por entrada.",
+  "entradas": 69054,
+  "esquema": 1,
+  "fecha": "2026-12-21",
+  "formas": 303715,
+  "fuente": "Wikizionario in italiano, estratto con wiktextract (kaikki.org)",
+  "gz_bytes": 5464564,
+  "gz_sha256": "409e37c0d2f4e31a3b1aa25681b6db8d5ea1800cc99fce1dce3bce39311ad766",
+  "idioma": "it",
+  "lemas": 64146,
+  "licencia": "CC BY-SA 4.0",
+  "origen_sha256": "9f35d5ac30f2fbab4774eb3e81ec6394806bd2723f802b405e7e9901185d5229",
+  "pagina": "https://it.wiktionary.org/wiki/",
+  "sha256": "045307e6a4943093124a2eb6907a7be441bf7b74db0b47c17de1b73705ed5423"
+}

@@ -1,0 +1,17 @@
+{
+  "bytes": 104783872,
+  "cambios": "Recortado por Genette: hasta 2 acepciones de 160 letras por entrada.",
+  "entradas": 400419,
+  "esquema": 1,
+  "fecha": "2026-12-21",
+  "formas": 1690115,
+  "fuente": "Wiktionnaire en français, extrait avec wiktextract (kaikki.org)",
+  "gz_bytes": 34238922,
+  "gz_sha256": "1a7354a6fb85385fb86338a5480bf8024b8a68532357e3c5a1355deee8d2ffef",
+  "idioma": "fr",
+  "lemas": 384331,
+  "licencia": "CC BY-SA 4.0",
+  "origen_sha256": "61d27bfc4bef9eb8f19d6e280ebf310adb07196da41d2f5777ff5942bef66a28",
+  "pagina": "https://fr.wiktionary.org/wiki/",
+  "sha256": "22524f1cc0452fb1c928641f4cfc4cb0d859ac150e80b2c5a30466308661fd35"
+}
